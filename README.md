@@ -76,6 +76,7 @@ Entries are ordered alphabetically within each section. Entries marked "(maintai
 
 - [haiku.rag](https://github.com/ggozad/haiku.rag) - Question answering over your own documents with citations, using an embedded LanceDB database and models through Ollama by default.
 - [LlamaIndex](https://github.com/run-llama/llama_index) - Framework for loading, indexing and querying documents, with integrations for local embedding models and vector stores.
+- [LocalRecall](https://github.com/mudler/LocalRecall) - REST API and web interface for managing knowledge bases of files in local vector stores, without a GPU or cloud service.
 - [txtai](https://github.com/neuml/txtai) - All-in-one embeddings database and framework for semantic search and language model workflows that runs locally.
 
 ## Related lists
